@@ -2,7 +2,7 @@
 
 **What design capability actually ships inside your coding agent — measured, dated, and open.**
 
-`2026-11-30` · 37 skills · 11 DESIGN.md collections · 6 extractors & specs
+`2026-12-07` · 37 skills · 11 DESIGN.md collections · 6 extractors & specs
 
 ---
 
@@ -49,43 +49,43 @@ Raw data and refresh errors: [`data/snapshots/`](data/snapshots/).
 
 | # | Project | What it does | Score | Stars | Updated | License |
 |---|---|---|---:|---:|---|---|
-| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX acros… | 100 | 156,117 | 2026-11-30 | MIT |
-| 2 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents… | 93 | 8,147 | 2026-11-13 | MIT |
-| 3 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选… | 88 | 31,291 | 2026-11-23 | MIT |
-| 4 | [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | Give your AI coding agent a design system. One command installs 500+ quality-graded… | 88 | 640 | 2026-11-30 | MIT |
-| 5 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 87 | 63,253 | 2026-11-11 | MIT |
-| 6 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | UI design skill for Claude Code, Codex and other AI agents: explore distinct direct… | 84 | 4,112 | 2026-11-30 | MIT |
-| 7 | [Vieeeeeee/wibi-style](https://github.com/Vieeeeeee/wibi-style) | 47 installable visual-design skills for Codex, with reusable Python tooling and ver… | 78 | 189 | 2026-11-27 | NOASSERTION |
-| 8 | [arla6ka/design.how](https://github.com/arla6ka/design.how) | Design systems, skills and visuals for coding agents | 71 | 646 | 2026-11-18 | MIT |
-| 9 | [oil-oil/beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。 | 70 | 2,032 | 2026-11-24 | MIT |
-| 10 | [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pix… | 70 | 531 | 2026-09-16 | MIT |
-| 11 | [referodesign/refero_skill](https://github.com/referodesign/refero_skill) | Research-first design skill for AI agents. 150K+ real app screens and flows via Ref… | 68 | 376 | 2026-11-25 | MIT |
-| 12 | [murphytrueman/design-system-ops](https://github.com/murphytrueman/design-system-ops) | Claude Code skills for the work that keeps a design system alive | 67 | 227 | 2026-09-24 | MIT |
-| 13 | [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill \| Opinionated design advis… | 66 | 696 | 2026-10-13 | MIT |
-| 14 | [Owl-Listener/ai-design-skills](https://github.com/Owl-Listener/ai-design-skills) | AI Design Skills Collection: agentic skills, commands, and plugins for designing AI… | 65 | 221 | 2026-06-09 | MIT |
-| 15 | [dominikmartn/hue](https://github.com/dominikmartn/hue) | open-source skill that learns any brand and turns it into a complete design system.… | 63 | 971 | 2026-11-10 | MIT |
-| 16 | [touchine-ojo/OJO-Design-Skills](https://github.com/touchine-ojo/OJO-Design-Skills) | Reusable UI/UX design skills for AI coding agents — Codex, Claude Code, ZCode, and… | 63 | 207 | 2026-11-01 | MIT |
-| 17 | [ehmo/slopkit](https://github.com/ehmo/slopkit) | Anti-slop skills for AI agents: slopbeth cleans the shipped writing, slopgent clean… | 63 | 117 | 2026-07-22 | MIT |
-| 18 | [cuellarfr/design-skills](https://github.com/cuellarfr/design-skills) | UX and design skills for Claude Code — research, critique, accessibility, journey m… | 62 | 135 | 2026-09-30 | MIT |
-| 19 | [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | The Claude Code skill that directs a website like a film. Commit-sheet, generated a… | 60 | 935 | 2026-08-06 | MIT |
-| 20 | [jiji262/claude-design-skill](https://github.com/jiji262/claude-design-skill) | A portable Claude Skill that turns Claude into an expert designer for HTML artifact… | 59 | 227 | 2026-11-23 | MIT |
-| 21 | [uxKero/anydesign](https://github.com/uxKero/anydesign) | Claude skill that analyzes images, websites, and Figma files and generates a struct… | 55 | 255 | 2026-09-15 | MIT |
-| 22 | [SpaceZephyr/design-buddy](https://github.com/SpaceZephyr/design-buddy) | Design Buddy: visual production Agent Skills for brand design systems, GPT-image-2… | 54 | 189 | 2026-07-06 | — |
-| 23 | [cth9191/motion-design](https://github.com/cth9191/motion-design) | Motion design skill for Codex and Claude Code. Adapt source examples into complete… | 53 | 290 | 2026-09-06 | — |
-| 24 | [Nutlope/variate](https://github.com/Nutlope/variate) | A compact design skill that generates four design variations of a component to iter… | 52 | 224 | 2026-08-20 | MIT |
-| 25 | [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slo… | 51 | 1,101 | 2026-08-21 | MIT |
-| 26 | [zeke/swiss-design-skill](https://github.com/zeke/swiss-design-skill) | A Swiss International Style design system skill for AI agents | 50 | 165 | 2026-09-24 | MIT |
-| 27 | [MickeyAlton33/web-designer-plugin](https://github.com/MickeyAlton33/web-designer-plugin) | Award-winning web design skill for Claude Code. 48 patterns from 38 top websites. S… | 46 | 119 | 2026-06-10 | MIT |
+| 1 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | An AI skill that provides design intelligence for building professional UI/UX acros… | 100 | 160,126 | 2026-12-07 | MIT |
+| 2 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents… | 94 | 8,676 | 2026-11-13 | MIT |
+| 3 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | Huashu Design 3.0 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / 可编辑 PPTX / 动画 / 信息图 · 六个候选… | 88 | 31,809 | 2026-12-05 | MIT |
+| 4 | [kwakseongjae/oh-my-design](https://github.com/kwakseongjae/oh-my-design) | Give your AI coding agent a design system. One command installs 500+ quality-graded… | 88 | 656 | 2026-11-30 | MIT |
+| 5 | [Nutlope/hallmark](https://github.com/Nutlope/hallmark) | Anti-AI-slop design skill for Claude Code, Cursor, and Codex. | 87 | 68,003 | 2026-11-11 | MIT |
+| 6 | [oil-oil/oil-ui](https://github.com/oil-oil/oil-ui) | UI design skill for Claude Code, Codex and other AI agents: explore distinct direct… | 84 | 4,340 | 2026-12-07 | MIT |
+| 7 | [Vieeeeeee/wibi-style](https://github.com/Vieeeeeee/wibi-style) | 47 installable visual-design skills for Codex, with reusable Python tooling and ver… | 78 | 189 | 2026-12-04 | NOASSERTION |
+| 8 | [arla6ka/design.how](https://github.com/arla6ka/design.how) | Design systems, skills and visuals for coding agents | 71 | 665 | 2026-11-18 | MIT |
+| 9 | [oil-oil/beautify-github-readme](https://github.com/oil-oil/beautify-github-readme) | README design skill for Claude Code & Codex. 帮你把 GitHub README 做得好看又好懂。 | 70 | 2,058 | 2026-12-05 | MIT |
+| 10 | [sunchaokun/PPT-Design-Skill](https://github.com/sunchaokun/PPT-Design-Skill) | Precision PPT design skill for OpenCode/Claude Code/Codex, with 40,000+ styles, pix… | 70 | 541 | 2026-09-16 | MIT |
+| 11 | [murphytrueman/design-system-ops](https://github.com/murphytrueman/design-system-ops) | Claude Code skills for the work that keeps a design system alive | 67 | 237 | 2026-09-24 | MIT |
+| 12 | [joeseesun/qiaomu-design](https://github.com/joeseesun/qiaomu-design) | 偏执型设计顾问：反 AI 味设计 + 风格试衣间 + 58 站设计系统库的 Claude Code Skill \| Opinionated design advis… | 66 | 701 | 2026-10-13 | MIT |
+| 13 | [referodesign/refero_skill](https://github.com/referodesign/refero_skill) | Research-first design skill for AI agents. 150K+ real app screens and flows via Ref… | 64 | 384 | 2026-11-25 | MIT |
+| 14 | [dominikmartn/hue](https://github.com/dominikmartn/hue) | open-source skill that learns any brand and turns it into a complete design system.… | 63 | 975 | 2026-11-10 | MIT |
+| 15 | [ehmo/slopkit](https://github.com/ehmo/slopkit) | Anti-slop skills for AI agents: slopbeth cleans the shipped writing, slopgent clean… | 63 | 118 | 2026-07-22 | MIT |
+| 16 | [cuellarfr/design-skills](https://github.com/cuellarfr/design-skills) | UX and design skills for Claude Code — research, critique, accessibility, journey m… | 62 | 141 | 2026-09-30 | MIT |
+| 17 | [agiwhitelist/auteur](https://github.com/agiwhitelist/auteur) | The Claude Code skill that directs a website like a film. Commit-sheet, generated a… | 60 | 941 | 2026-08-06 | MIT |
+| 18 | [Owl-Listener/ai-design-skills](https://github.com/Owl-Listener/ai-design-skills) | AI Design Skills Collection: agentic skills, commands, and plugins for designing AI… | 60 | 224 | 2026-06-09 | MIT |
+| 19 | [uxKero/anydesign](https://github.com/uxKero/anydesign) | Claude skill that analyzes images, websites, and Figma files and generates a struct… | 56 | 262 | 2026-09-15 | MIT |
+| 20 | [touchine-ojo/OJO-Design-Skills](https://github.com/touchine-ojo/OJO-Design-Skills) | Reusable UI/UX design skills for AI coding agents — Codex, Claude Code, ZCode, and… | 55 | 218 | 2026-11-01 | MIT |
+| 21 | [jiji262/claude-design-skill](https://github.com/jiji262/claude-design-skill) | A portable Claude Skill that turns Claude into an expert designer for HTML artifact… | 54 | 228 | 2026-11-23 | MIT |
+| 22 | [SpaceZephyr/design-buddy](https://github.com/SpaceZephyr/design-buddy) | Design Buddy: visual production Agent Skills for brand design systems, GPT-image-2… | 54 | 190 | 2026-07-06 | — |
+| 23 | [Nutlope/variate](https://github.com/Nutlope/variate) | A compact design skill that generates four design variations of a component to iter… | 52 | 225 | 2026-08-20 | MIT |
+| 24 | [superdesigndev/superdesign-skill](https://github.com/superdesigndev/superdesign-skill) | The design skill for Claude Code, Cursor and any coding agent. Stop shipping AI-slo… | 51 | 1,121 | 2026-08-21 | MIT |
+| 25 | [zeke/swiss-design-skill](https://github.com/zeke/swiss-design-skill) | A Swiss International Style design system skill for AI agents | 50 | 166 | 2026-09-24 | MIT |
+| 26 | [MickeyAlton33/web-designer-plugin](https://github.com/MickeyAlton33/web-designer-plugin) | Award-winning web design skill for Claude Code. 48 patterns from 38 top websites. S… | 47 | 122 | 2026-06-10 | MIT |
+| 27 | [cth9191/motion-design](https://github.com/cth9191/motion-design) | Motion design skill for Codex and Claude Code. Adapt source examples into complete… | 46 | 292 | 2026-09-06 | — |
 | 28 | [tasteskill/tasteskill](https://github.com/tasteskill/tasteskill) ⚠ unavailable since 2026-11-19 | The Anti-Slop Frontend Framework for AI Agents | 44 | 329 | 2026-05-24 | MIT |
-| 29 | [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | Professional mobile app UI/UX design skill for Claude Code | 42 | 617 | 2026-10-28 | — |
-| 30 | [Ilm-Alan/frontend-design](https://github.com/Ilm-Alan/frontend-design) | Frontend design skill for Claude Code, Codex, and Gemini CLI. Eight aesthetic ancho… | 42 | 201 | 2026-09-26 | MIT |
-| 31 | [moguzbulbul/blueprint-animation](https://github.com/moguzbulbul/blueprint-animation) | Claude Design skill: animated before → after UX redesign, explained step by step th… | 41 | 448 | 2026-09-27 | NOASSERTION |
-| 32 | [ziguishian/brand-design-skill](https://github.com/ziguishian/brand-design-skill) | Brand Design Skill 是一个 image-first 的 Codex 品牌设计 Skill。它通过对话式流程引导 Agent 完成苏格拉底式需求澄清、… | 41 | 212 | 2026-06-27 | — |
-| 33 | [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles) | A motion design skill with two modes — build interactive components with purposeful… | 39 | 1,673 | 2026-05-30 | MIT |
-| 34 | [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | Agent Skill for systematic UX writing — scale content quality through AI-powered de… | 39 | 271 | 2026-05-26 | MIT |
-| 35 | [senlindesign/claude2figma](https://github.com/senlindesign/claude2figma) | An enforcement layer for Claude Code + Figma — 4 skills that keep AI on your Design… | 38 | 210 | 2026-05-13 | MIT |
-| 36 | [ponyodong2026/ponyo-cover-anchor-system](https://github.com/ponyodong2026/ponyo-cover-anchor-system) | Xiaohongshu cover design skill: information density × visual anchors | 36 | 232 | 2026-06-22 | — |
-| 37 | [alima-max/prototype-to-figma-skill](https://github.com/alima-max/prototype-to-figma-skill) | Claude skill: Prototype → Figma. Analyzes a Claude Code prototype, maps components… | 34 | 143 | 2026-07-28 | MIT |
+| 29 | [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design) | Professional mobile app UI/UX design skill for Claude Code | 42 | 666 | 2026-10-28 | — |
+| 30 | [Ilm-Alan/frontend-design](https://github.com/Ilm-Alan/frontend-design) | Frontend design skill for Claude Code, Codex, and Gemini CLI. Eight aesthetic ancho… | 42 | 214 | 2026-09-26 | MIT |
+| 31 | [moguzbulbul/blueprint-animation](https://github.com/moguzbulbul/blueprint-animation) | Claude Design skill: animated before → after UX redesign, explained step by step th… | 41 | 449 | 2026-09-27 | NOASSERTION |
+| 32 | [ziguishian/brand-design-skill](https://github.com/ziguishian/brand-design-skill) | Brand Design Skill 是一个 image-first 的 Codex 品牌设计 Skill。它通过对话式流程引导 Agent 完成苏格拉底式需求澄清、… | 41 | 216 | 2026-06-27 | — |
+| 33 | [kylezantos/design-motion-principles](https://github.com/kylezantos/design-motion-principles) | A motion design skill with two modes — build interactive components with purposeful… | 39 | 1,714 | 2026-05-30 | MIT |
+| 34 | [content-designer/ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | Agent Skill for systematic UX writing — scale content quality through AI-powered de… | 39 | 275 | 2026-05-26 | MIT |
+| 35 | [senlindesign/claude2figma](https://github.com/senlindesign/claude2figma) | An enforcement layer for Claude Code + Figma — 4 skills that keep AI on your Design… | 38 | 211 | 2026-05-13 | MIT |
+| 36 | [ponyodong2026/ponyo-cover-anchor-system](https://github.com/ponyodong2026/ponyo-cover-anchor-system) | Xiaohongshu cover design skill: information density × visual anchors | 36 | 234 | 2026-06-22 | — |
+| 37 | [alima-max/prototype-to-figma-skill](https://github.com/alima-max/prototype-to-figma-skill) | Claude skill: Prototype → Figma. Analyzes a Claude Code prototype, maps components… | 34 | 144 | 2026-07-28 | MIT |
 
 ## DESIGN.md collections
 
@@ -93,13 +93,13 @@ Corpora of design systems you can drop into an agent. Ranked by stars — a coll
 
 | # | Project | Score | Stars | Updated | License |
 |---|---|---:|---:|---|---|
-| 1 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 63 | 129,866 | 2026-10-28 | MIT |
-| 2 | [VoltAgent/awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) | 35 | 4,736 | 2026-06-20 | MIT |
-| 3 | [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 61 | 3,841 | 2026-06-28 | MIT |
-| 4 | [kzhrknt/awesome-design-md-jp](https://github.com/kzhrknt/awesome-design-md-jp) | 73 | 1,031 | 2026-11-30 | MIT |
-| 5 | [Meliwat/awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md) | 43 | 654 | 2026-05-21 | MIT |
-| 6 | [VoltAgent/official-design-md](https://github.com/VoltAgent/official-design-md) | 36 | 536 | 2026-09-21 | MIT |
-| 7 | [Khalidabdi1/design-ai](https://github.com/Khalidabdi1/design-ai) | 65 | 254 | 2026-11-26 | MIT |
+| 1 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | 76 | 136,288 | 2026-12-06 | MIT |
+| 2 | [VoltAgent/awesome-claude-design](https://github.com/VoltAgent/awesome-claude-design) | 35 | 4,808 | 2026-06-20 | MIT |
+| 3 | [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | 61 | 3,930 | 2026-06-28 | MIT |
+| 4 | [kzhrknt/awesome-design-md-jp](https://github.com/kzhrknt/awesome-design-md-jp) | 73 | 1,044 | 2026-12-07 | MIT |
+| 5 | [Meliwat/awesome-ios-design-md](https://github.com/Meliwat/awesome-ios-design-md) | 43 | 663 | 2026-05-21 | MIT |
+| 6 | [VoltAgent/official-design-md](https://github.com/VoltAgent/official-design-md) | 36 | 542 | 2026-09-21 | MIT |
+| 7 | [Khalidabdi1/design-ai](https://github.com/Khalidabdi1/design-ai) | 60 | 255 | 2026-11-26 | MIT |
 | 8 | [ricocc/brands-design-md](https://github.com/ricocc/brands-design-md) | 42 | 180 | 2026-08-05 | — |
 | 9 | [fchangjun/awesome-design-md-cn](https://github.com/fchangjun/awesome-design-md-cn) | 45 | 152 | 2026-07-07 | — |
 | 10 | [scroobius-pip/fudge-design-md](https://github.com/scroobius-pip/fudge-design-md) | 63 | 127 | 2026-11-21 | MIT |
@@ -111,12 +111,12 @@ Tools that turn a live site (or a brand) into a `DESIGN.md`, plus the format spe
 
 | # | Project | What it does | Score | Stars | Updated | License |
 |---|---|---|---:|---:|---|---|
-| 1 | [fivetaku/insane-design](https://github.com/fivetaku/insane-design) | URL one-shot design system extractor — fetches real CSS, analyzes tokens, generates… | 88 | 135 | 2026-11-23 | MIT |
-| 2 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | A format specification for describing a visual identity to coding agents. DESIGN.md… | 86 | 29,223 | 2026-11-18 | Apache-2.0 |
-| 3 | [Railly/tinte](https://github.com/Railly/tinte) | Compile your design system into an Agent Plugin. Extract an identity from any refer… | 79 | 637 | 2026-11-17 | MIT |
-| 4 | [shaom/brand-to-design-md-skill](https://github.com/shaom/brand-to-design-md-skill) | A portable local skill that turns a public brand URL into a source-aware DESIGN.md,… | 40 | 212 | 2026-08-08 | — |
-| 5 | [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | Chrome extension to extract styles from any website and generate DESIGN.md files an… | 37 | 3,233 | 2026-05-25 | MIT |
-| 6 | [bergside/design-md-figma](https://github.com/bergside/design-md-figma) | Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL… | 33 | 160 | 2026-05-25 | MIT |
+| 1 | [fivetaku/insane-design](https://github.com/fivetaku/insane-design) | URL one-shot design system extractor — fetches real CSS, analyzes tokens, generates… | 88 | 138 | 2026-12-04 | MIT |
+| 2 | [google-labs-code/design.md](https://github.com/google-labs-code/design.md) | A format specification for describing a visual identity to coding agents. DESIGN.md… | 86 | 29,673 | 2026-11-18 | Apache-2.0 |
+| 3 | [Railly/tinte](https://github.com/Railly/tinte) | Compile your design system into an Agent Plugin. Extract an identity from any refer… | 79 | 638 | 2026-11-17 | MIT |
+| 4 | [shaom/brand-to-design-md-skill](https://github.com/shaom/brand-to-design-md-skill) | A portable local skill that turns a public brand URL into a source-aware DESIGN.md,… | 40 | 213 | 2026-08-08 | — |
+| 5 | [bergside/design-md-chrome](https://github.com/bergside/design-md-chrome) | Chrome extension to extract styles from any website and generate DESIGN.md files an… | 37 | 3,254 | 2026-05-25 | MIT |
+| 6 | [bergside/design-md-figma](https://github.com/bergside/design-md-figma) | Figma plugin that extracts local style guidelines and generates DESIGN.md and SKILL… | 33 | 162 | 2026-05-25 | MIT |
 
 ## Get listed / correct a row
 
