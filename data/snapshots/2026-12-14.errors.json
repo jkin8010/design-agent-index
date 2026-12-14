@@ -1,0 +1,11 @@
+[
+ {
+  "repo": "tasteskill/tasteskill",
+  "url": "https://api.github.com/repos/tasteskill/tasteskill",
+  "http_status": 404,
+  "stage": "meta",
+  "ts": "2026-12-14T15:45:01.835285+00:00",
+  "kind": "unavailable",
+  "message": "HTTP Error 404: Not Found"
+ }
+]
